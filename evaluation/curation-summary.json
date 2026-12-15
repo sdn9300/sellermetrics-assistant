@@ -1,0 +1,19 @@
+{
+  "raw_rows": 300,
+  "seed_rows": 30,
+  "similar_rows": 270,
+  "counts": {
+    "seed": 30,
+    "keep": 129,
+    "remove": 116,
+    "review": 25
+  },
+  "curated_rows": 159,
+  "kept_new": 129,
+  "style": {
+    "raw_next_check": 300,
+    "raw_caveat": 300,
+    "curated_next_check": 159,
+    "curated_caveat": 159
+  }
+}

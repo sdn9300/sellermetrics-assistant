@@ -1,0 +1,11 @@
+prompt,category
+"My best customers have stopped buying. How do I identify them in data?",RFM
+"What is the difference between a new customer and a repeat customer in reports?",RFM
+"Traffic from ads converts worse than organic traffic. What should I compare?",Funnel
+"How do I know if my checkout page is the problem or my product page is?",Funnel
+"Should I offer free shipping above a minimum order value? How do I test it?",Sales and pricing
+"One product brings most of my revenue. Is that risky?",Sales and pricing
+"Returns increased after I changed courier. How do I check if the courier is the cause?",Returns
+"How much revenue did I really keep after refunds this month?",Returns
+"Which products should I reorder first with limited cash?",Inventory
+"My sales report shows orders with no customer ID. Why does that matter?",Data quality

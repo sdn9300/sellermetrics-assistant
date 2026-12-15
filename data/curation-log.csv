@@ -1,0 +1,301 @@
+row,source,domain,verdict,reason,style_flags,instruction
+1,original,,seed,"original seed row, retained once from seed file",,How can I check if one size or variant causes most returns?
+2,similar,corporate-business,keep,"e-commerce/customer analytics signals: average order value, order value",,What does a declining average order value typically signal?
+3,similar,corporate-business,remove,domain drift: multi-sector,,How do we correlate revenue dynamics with corporate performance during a multi-sector turnaround?
+4,similar,corporate-business,keep,"e-commerce/customer analytics signals: cart, abandonment, shipping",,How does a high cart abandonment rate correlate with shipping costs?
+5,similar,corporate-business,keep,e-commerce/customer analytics signals: loyalty,,What is the best metric for measuring customer brand loyalty?
+6,similar,corporate-business,remove,"domain drift: supermarket, mobile money",,How can we optimize shelf-space allocation using supermarket mobile money transaction heatmaps?
+7,similar,corporate-business,review,no clear e-commerce signal in prompt; excluded pending manual review,,How can we translate informal market fluctuations like 'Varotra tsy raikitra' into sales forecasts?
+8,similar,corporate-business,keep,"e-commerce/customer analytics signals: cart, abandonment",,Which incentive structures most effectively reduce cart abandonment among price-sensitive buyers?
+9,similar,corporate-business,remove,domain drift: efd,,What diagnostic query explains the variance between EFD receipts and actual bank deposits?
+10,similar,corporate-business,keep,"e-commerce/customer analytics signals: ltv, cac",,How should I interpret a rising CAC to LTV ratio?
+11,similar,corporate-business,remove,domain drift: creative industry,,Which metrics highlight underperforming service lines in our creative industry client base?
+12,similar,corporate-business,remove,"domain drift: vat, logistics mobile",,What dashboard metrics best track VAT compliance risks in our logistics mobile reconciliations?
+13,similar,corporate-business,keep,e-commerce/customer analytics signals: rfm,,What is the best way to visualize customer migration between RFM segments?
+14,similar,corporate-business,remove,domain drift: farm-to-market,,Which retail analytics best identify shrinkage patterns in our farm-to-market distribution network?
+15,similar,corporate-business,keep,"e-commerce/customer analytics signals: retention, cohort",,What is the difference between cohort retention and rolling retention?
+16,similar,corporate-business,keep,e-commerce/customer analytics signals: customer segment,,How do I identify the most profitable customer segments?
+17,similar,corporate-business,keep,e-commerce/customer analytics signals: inventory,,What metrics indicate inventory bloat versus genuine demand suppression?
+18,similar,corporate-business,keep,"e-commerce/customer analytics signals: rfm, win-back",,Which RFM segment is most likely to respond to win-back offers?
+19,similar,corporate-business,remove,domain drift: global sales teams,,How do information flow metrics across hierarchies impact performance in distributed global sales teams?
+20,similar,corporate-business,remove,domain drift: sales and marketing silos,,Which collaboration metrics prove that breaking sales and marketing silos directly increases revenue?
+21,similar,corporate-business,keep,e-commerce/customer analytics signals: rfm,,What is the best way to weight RFM scores for luxury goods?
+22,similar,corporate-business,keep,e-commerce/customer analytics signals: purchase frequency,,How should I segment customers based on purchase frequency alone?
+23,similar,corporate-business,keep,"e-commerce/customer analytics signals: customer acquisition, cac",,What is the difference between CAC and blended customer acquisition cost?
+24,similar,corporate-business,keep,e-commerce/customer analytics signals: return rate,,How do we isolate fraud losses from genuine return rate spikes?
+25,similar,corporate-business,keep,e-commerce/customer analytics signals: churn,,Which metric identifies customers at risk of churning in retail?
+26,similar,corporate-business,review,no clear e-commerce signal in prompt; excluded pending manual review,,How do I measure the impact of a price increase on demand?
+27,similar,corporate-business,remove,domain drift: banking,,How do restructured sales incentives impact employee behavior and customer trust metrics in banking?
+28,similar,corporate-business,remove,domain drift: vat,,How do we adjust customer value scores for domestic reverse charge VAT implications?
+29,similar,corporate-business,keep,"e-commerce/customer analytics signals: retention, cohort",,What is the best method for calculating cohort retention rates?
+30,similar,corporate-business,keep,e-commerce/customer analytics signals: retargeting,,How do I determine the ROI of a retargeting ad campaign?
+31,similar,corporate-business,remove,domain drift: fintech,,What segmentation strategy isolates high-growth fintech users from dormant accounts?
+32,similar,corporate-business,keep,e-commerce/customer analytics signals: product return,,What is the most effective way to analyze product return reasons?
+33,similar,corporate-business,keep,"e-commerce/customer analytics signals: average order value, discount, order value",,What is the impact of discounted bundles on average order value?
+34,similar,corporate-business,keep,e-commerce/customer analytics signals: customer acquisition,,What are the signs of a failing customer acquisition strategy?
+35,similar,corporate-business,remove,"domain drift: enterprise, cloud-derived",,What does a sudden drop in cloud-derived LTV signal about enterprise churn?
+36,similar,corporate-business,remove,domain drift: franchise,,Which metrics explain the decline in franchisee performance during local economic downturns?
+37,similar,corporate-business,keep,e-commerce/customer analytics signals: rfm,,What is the best way to handle outliers in RFM scoring?
+38,original,,seed,"original seed row, retained once from seed file",,Who are Champions in RFM and what should I do for them?
+39,similar,corporate-business,keep,e-commerce/customer analytics signals: rfm,,How do we adjust RFM models for volatile currency fluctuations in emerging markets?
+40,original,,seed,"original seed row, retained once from seed file",,What is cart abandonment rate?
+41,similar,corporate-business,remove,"domain drift: enterprise, sponsorship",,What tiered benefit package structures optimize long-term partnership value in enterprise sponsorship models?
+42,similar,corporate-business,remove,domain drift: payroll,,What payroll automation metrics indicate genuine SMB operational efficiency gains?
+43,similar,corporate-business,review,ambiguous relevance or possible unsupported benchmark/target; excluded pending manual review,,How do we define B2C package segmentation strategies using pragmatic commercial operations data?
+44,similar,corporate-business,keep,"e-commerce/customer analytics signals: return rate, promo",,How does a high return rate impact my net promotional value?
+45,similar,corporate-business,remove,domain drift: export sme,,Which customer segments drive the most volatile cash flow in our export SME portfolio?
+46,original,,seed,"original seed row, retained once from seed file",,How do I find slow-moving inventory from sales data?
+47,similar,corporate-business,remove,domain drift: rural land,,How can we quantify the revenue risk of incomplete rural land due diligence disclosures?
+48,similar,corporate-business,keep,"e-commerce/customer analytics signals: sales forecasting, seasonality",,How does seasonality impact the accuracy of sales forecasting models?
+49,similar,corporate-business,keep,"e-commerce/customer analytics signals: gross merchandise, net sales",,What is the difference between gross merchandise volume and net sales?
+50,similar,corporate-business,remove,"domain drift: recruitment, mlm",,How do we spot predatory recruitment patterns in our global MLM sales data?
+51,similar,corporate-business,keep,e-commerce/customer analytics signals: repeat purchase,,How do I calculate the average time between repeat purchases?
+52,similar,corporate-business,keep,"e-commerce/customer analytics signals: basket, basket size, promo",,What sales diagnostics reveal why basket size shrinks after promo?
+53,similar,corporate-business,keep,e-commerce/customer analytics signals: rfm,,How should I handle outliers in my RFM recency calculations?
+54,similar,corporate-business,keep,e-commerce/customer analytics signals: organic growth,,What is the most reliable way to measure organic growth?
+55,similar,corporate-business,keep,"e-commerce/customer analytics signals: customer lifetime, return rate, lifetime value",,How does a high return rate affect Customer Lifetime Value calculations?
+56,similar,corporate-business,remove,domain drift: sponsorship,,Which sponsorship tier metrics best balance developer psychology with sustainable open-source monetization?
+57,similar,corporate-business,keep,"e-commerce/customer analytics signals: funnel, email marketing",,Which metric tracks the efficiency of my email marketing funnel?
+58,similar,corporate-business,remove,domain drift: efd,,How do we correlate EFD machine uptime with daily sales performance in our retail outlets?
+59,similar,corporate-business,remove,domain drift: affiliate equity,,What indicators expose hidden risks in cross-border affiliate equity structures for investors?
+60,similar,corporate-business,keep,e-commerce/customer analytics signals: visitor,,How do I calculate the revenue per visitor for specific channels?
+61,similar,corporate-business,keep,e-commerce/customer analytics signals: order cancellation,,How do I diagnose a sudden spike in order cancellation rates?
+62,similar,corporate-business,keep,e-commerce/customer analytics signals: churn,,Which metric best identifies churn risk in a subscription model?
+63,similar,corporate-business,keep,e-commerce/customer analytics signals: sku,,Which tiered pricing table structures best balance SKU profitability with consumer demand elasticity?
+64,similar,corporate-business,review,no clear e-commerce signal in prompt; excluded pending manual review,,How can I identify the tipping point for customer attrition?
+65,similar,corporate-business,keep,e-commerce/customer analytics signals: segmentation,,Which segmentation strategy works best for high-frequency low-value buyers?
+66,similar,corporate-business,keep,e-commerce/customer analytics signals: customer acquisition,,How should I calculate the payback period for customer acquisition?
+67,similar,corporate-business,keep,"e-commerce/customer analytics signals: conversion, page load",,What is the relationship between page load speed and conversion rate?
+68,similar,corporate-business,remove,duplicate or near-duplicate of an earlier kept prompt,,What is the relationship between page load speed and conversion rates?
+69,similar,corporate-business,keep,"e-commerce/customer analytics signals: attribution, customer journey",,How does AI-driven personalization impact our omnichannel customer journey attribution models?
+70,original,,seed,"original seed row, retained once from seed file",,What does a high recency score mean?
+71,similar,corporate-business,keep,"e-commerce/customer analytics signals: conversion, product reviews",,How do I analyze the impact of product reviews on conversion?
+72,original,,seed,"original seed row, retained once from seed file",,What is a bestseller by units versus by revenue?
+73,similar,corporate-business,keep,e-commerce/customer analytics signals: rfm,,How should I weigh recency versus frequency in RFM modeling?
+74,similar,corporate-business,keep,"e-commerce/customer analytics signals: discount, discount depth",,What is the impact of discount depth on long-term customer value?
+75,similar,corporate-business,remove,domain drift: cocoa,,How do we adjust sales diagnostics for seasonal cocoa trading volume fluctuations?
+76,similar,corporate-business,keep,e-commerce/customer analytics signals: lifetime value,,How should I segment customers based on lifetime value tiers?
+77,similar,corporate-business,remove,"domain drift: b2b, saas",,What discovery technique metrics most strongly correlate with higher close rates in B2B SaaS?
+78,similar,corporate-business,remove,"domain drift: beauty service, nhil",,How should we segment beauty service clients based on NHIL tax contribution and spend?
+79,similar,corporate-business,keep,"e-commerce/customer analytics signals: returns, contribution margin per order",,How do I calculate the contribution margin per order after returns?
+80,similar,corporate-business,keep,"e-commerce/customer analytics signals: e-commerce, cart, abandonment",,What are the primary drivers of cart abandonment rates in e-commerce?
+81,similar,corporate-business,keep,"e-commerce/customer analytics signals: rfm, return rate",,How do we reconcile high return rates with stable RFM scores?
+82,similar,corporate-business,keep,"e-commerce/customer analytics signals: customer segment, segmentation",,How should I weigh frequency versus recency in customer segmentation?
+83,similar,corporate-business,keep,e-commerce/customer analytics signals: loyalty,,How do I measure the effectiveness of a loyalty program?
+84,similar,corporate-business,keep,e-commerce/customer analytics signals: lifetime spend,,What is the best way to segment customers by lifetime spend?
+85,similar,corporate-business,remove,domain drift: quarterly earnings,,How do historical sales data retrieval methods improve accuracy in our quarterly earnings analysis?
+86,similar,corporate-business,remove,domain drift: asx,,How should we weight recency versus frequency for ASX-listed retail customer scoring?
+87,similar,corporate-business,keep,"e-commerce/customer analytics signals: checkout, funnel",,Which analytics pinpoint friction in our mobile checkout funnel?
+88,similar,corporate-business,remove,duplicate or near-duplicate of an earlier kept prompt,,How does a high return rate affect my Customer Lifetime Value?
+89,original,,seed,"original seed row, retained once from seed file",,What is repeat purchase rate and how is it calculated?
+90,similar,corporate-business,keep,"e-commerce/customer analytics signals: conversion, traffic",,What diagnostics explain dropping conversion despite steady traffic?
+91,similar,corporate-business,keep,"e-commerce/customer analytics signals: discount, discount depth",,How should I analyze the relationship between discount depth and volume?
+92,original,,seed,"original seed row, retained once from seed file",,What should a weekly seller dashboard show?
+93,original,,seed,"original seed row, retained once from seed file",,"What is the difference between gross sales, net sales and revenue?"
+94,similar,corporate-business,remove,domain drift: b2b,,How does strategic scheduling latency impact our high-value B2B contract close rates?
+95,similar,corporate-business,remove,"domain drift: microfinance, mobile money",,How can we reconcile mobile money discrepancies to improve microfinance customer scoring?
+96,similar,corporate-business,keep,e-commerce/customer analytics signals: churn,,What are the key indicators of customer churn in retail?
+97,similar,corporate-business,keep,"e-commerce/customer analytics signals: e-commerce, customer lifetime, lifetime value",,How do I calculate customer lifetime value for subscription-based e-commerce?
+98,similar,corporate-business,remove,domain drift: fmcg,,How do we optimize territory management for order bookers to maximize FMCG distribution coverage?
+99,similar,corporate-business,remove,"domain drift: boda boda, mobile wallet",,How do we segment boda boda fleet operators by ride frequency and mobile wallet balance?
+100,similar,corporate-business,review,no clear e-commerce signal in prompt; excluded pending manual review,,How should I measure the impact of a new payment gateway?
+101,similar,corporate-business,remove,"domain drift: digital protocol, financial reporting",,How do we benchmark our digital protocol adoption against standard financial reporting cycles?
+102,original,,seed,"original seed row, retained once from seed file",,How do I calculate view-to-purchase conversion?
+103,similar,corporate-business,keep,"e-commerce/customer analytics signals: checkout, conversion",,How do I diagnose a sudden drop in checkout conversion rates?
+104,similar,corporate-business,keep,e-commerce/customer analytics signals: attribution,,How should we adjust attribution models for cross-device mobile purchases?
+105,similar,corporate-business,remove,"domain drift: farmer, cooperative, farmer cooperative",,Which unit-based lending metrics best validate funding eligibility for our farmer cooperative collectives?
+106,similar,corporate-business,keep,e-commerce/customer analytics signals: purchase frequency,,What is the effect of limited-time offers on future purchase frequency?
+107,original,,seed,"original seed row, retained once from seed file",,How do I calculate discount percentage correctly?
+108,similar,corporate-business,remove,domain drift: outreach timing,,How does outreach timing effectiveness vary across industries based on current buyer behavior data?
+109,similar,corporate-business,remove,"domain drift: supermarket, mobile payment",,Which metrics best predict inventory stockouts in our supermarket chain's mobile payment data?
+110,original,,seed,"original seed row, retained once from seed file",,How do returns affect net revenue?
+111,similar,corporate-business,remove,"domain drift: peer-to-peer, pricing psychology, personal assets",,Which pricing psychology levers most effectively monetize personal assets on peer-to-peer platforms?
+112,similar,corporate-business,remove,domain drift: widget,,What elasticity models best determine optimal price points for our new widget launch strategy?
+113,similar,corporate-business,keep,"e-commerce/customer analytics signals: storefront, visitor",,How do I calculate the revenue per visitor for a storefront?
+114,similar,corporate-business,keep,e-commerce/customer analytics signals: rfm,,What is the best way to handle outliers in RFM analysis?
+115,similar,corporate-business,remove,"domain drift: federal grant, cooperative, geep",,Which GEEP framework metrics most reliably predict successful federal grant disbursement for cooperatives?
+116,similar,corporate-business,review,no clear e-commerce signal in prompt; excluded pending manual review,,Which metric measures the health of a product's long-term demand?
+117,similar,corporate-business,keep,"e-commerce/customer analytics signals: segmentation, lifetime value",,What segmentation strategy targets dormant users with high lifetime value?
+118,similar,corporate-business,remove,domain drift: mobile payment,,What metrics best indicate churn risk in our mobile payment user base?
+119,original,,seed,"original seed row, retained once from seed file",,What is the difference between a refund and a return?
+120,similar,corporate-business,keep,e-commerce/customer analytics signals: repeat purchase,,What is the significance of the repeat purchase ratio in growth?
+121,similar,corporate-business,remove,domain drift: hospitality,,How can we segment hospitality guests by spend frequency across our East African locations?
+122,similar,corporate-business,keep,e-commerce/customer analytics signals: rfm,,How should I weigh recency versus frequency in RFM scoring?
+123,similar,corporate-business,keep,e-commerce/customer analytics signals: cross-sell,,What is the most effective way to measure cross-sell success?
+124,similar,corporate-business,keep,"e-commerce/customer analytics signals: rfm, seasonal shoppers",,How should we reweight recency in RFM for seasonal shoppers?
+125,similar,corporate-business,keep,"e-commerce/customer analytics signals: returns, lifetime value",,How should I handle returns when calculating lifetime value?
+126,similar,corporate-business,review,ambiguous relevance or possible unsupported benchmark/target; excluded pending manual review,,What is the ideal target for a repeat purchase rate?
+127,similar,corporate-business,keep,"e-commerce/customer analytics signals: basket, basket size",,What is the best way to calculate the average basket size?
+128,original,,seed,"original seed row, retained once from seed file",,How do I spot products that sell only during discounts?
+129,similar,corporate-business,keep,"e-commerce/customer analytics signals: rfm, returns",,What is the best way to handle returns in RFM scoring?
+130,similar,corporate-business,remove,duplicate or near-duplicate of an earlier kept prompt,,How do I measure the lift from a loyalty program?
+131,similar,corporate-business,remove,"domain drift: b2b, pedagogical",,How do we diagnose specific funnel stages where B2B pedagogical training fails to convert?
+132,similar,corporate-business,keep,e-commerce/customer analytics signals: return rate,,How do I interpret a sudden spike in return rates?
+133,similar,corporate-business,remove,duplicate or near-duplicate of an earlier kept prompt,,Which KPI tracks the efficiency of a cross-selling strategy?
+134,similar,corporate-business,remove,domain drift: somali,,How can Somali SMEs optimize sales budgets using basic customer segmentation data?
+135,similar,corporate-business,remove,domain drift: poultry,,What segmentation logic separates profitable poultry farm clients from high-maintenance accounts?
+136,similar,corporate-business,remove,domain drift: aviation,,What ownership structure metrics influence our aviation asset management customer profiling?
+137,similar,corporate-business,keep,"e-commerce/customer analytics signals: promo, promotional offer",,How do I measure the incrementality of a specific promotional offer?
+138,similar,corporate-business,keep,e-commerce/customer analytics signals: churn,,Which metrics best predict churn for our high-value customer tier?
+139,similar,corporate-business,remove,domain drift: poultry,,What feed price variables most significantly impact our poultry farm customer lifetime value?
+140,similar,corporate-business,remove,"domain drift: enterprise, wlan",,What enterprise networking metrics signal impending market share loss during WLAN expansion?
+141,similar,corporate-business,keep,"e-commerce/customer analytics signals: aov, free shipping, shipping",,How do I analyze the impact of free shipping thresholds on AOV?
+142,original,,seed,"original seed row, retained once from seed file",,What is average order value?
+143,similar,corporate-business,remove,domain drift: tax compliance,,How can we correlate tax compliance costs with net margin trends?
+144,similar,corporate-business,keep,"e-commerce/customer analytics signals: conversion, session",,What is the relationship between session duration and conversion rate?
+145,similar,corporate-business,remove,"domain drift: agribusiness, mobile wallet",,Which analytics technique best predicts cash flow gaps in our agribusiness mobile wallets?
+146,similar,corporate-business,remove,domain drift: mobile transaction,,How do we validate customer segments against actual mobile transaction logs?
+147,similar,corporate-business,remove,domain drift: safari,,How should we weight safari booking lead times in our seasonal revenue forecasting model?
+148,similar,corporate-business,remove,domain drift: spaza,,Which analytics framework best tracks spaza shop inventory turnover against cash flow?
+149,similar,corporate-business,keep,"e-commerce/customer analytics signals: cart, checkout, abandonment",,How does cart abandonment rate correlate with checkout friction points?
+150,similar,corporate-business,keep,e-commerce/customer analytics signals: customer acquisition,,How do I calculate the Customer Acquisition Cost payback period?
+151,similar,corporate-business,keep,"e-commerce/customer analytics signals: e-commerce, inventory, inventory turnover",,What metric tracks the velocity of inventory turnover in e-commerce?
+152,similar,corporate-business,keep,"e-commerce/customer analytics signals: checkout, conversion, guest checkout",,What is the impact of guest checkout on overall conversion rates?
+153,original,,seed,"original seed row, retained once from seed file",,How do I find customers likely to churn?
+154,original,,seed,"original seed row, retained once from seed file",,How is checkout conversion different from overall conversion?
+155,original,,seed,"original seed row, retained once from seed file",,Sales are up but profit is down. What data should I check?
+156,similar,corporate-business,keep,"e-commerce/customer analytics signals: checkout, customer segment, segmentation, guest checkout",,How should I treat guest checkouts in a customer segmentation model?
+157,similar,corporate-business,remove,domain drift: creative industry,,What analytics reveal the true ROI of marketing spend on our creative industry freelancers?
+158,similar,corporate-business,remove,domain drift: mobile money,,How can we segment lapsed buyers using recent mobile money data?
+159,similar,corporate-business,keep,"e-commerce/customer analytics signals: average order value, free shipping, shipping, order value",,What is the impact of free shipping on average order value?
+160,similar,corporate-business,remove,"domain drift: quota settings, industrial sectors",,Do current quota settings accurately reflect benchmarked performance across industrial sectors?
+161,similar,corporate-business,review,no clear e-commerce signal in prompt; excluded pending manual review,,How do we standardize raw listing data for rapid internal distribution without losing density?
+162,similar,corporate-business,keep,"e-commerce/customer analytics signals: return rate, promo",,How does a high return rate impact the net promoter score?
+163,similar,corporate-business,remove,domain drift: sdr handoff,,How should we recalibrate SDR handoff metrics when trial-to-paid conversion stalls?
+164,similar,corporate-business,remove,domain drift: life insurance,,What agent efficiency metrics best track the ROI of our digital adoption pivot in life insurance?
+165,similar,corporate-business,keep,"e-commerce/customer analytics signals: returns, discount",,How should I analyze the correlation between returns and discount levels?
+166,similar,corporate-business,remove,"domain drift: telecom, mobile money",,Which anomaly detection method best flags irregularities in telecom reseller mobile money flows?
+167,similar,corporate-business,keep,e-commerce/customer analytics signals: product category,,Which metrics best evaluate the profitability of a specific product category?
+168,similar,corporate-business,remove,"domain drift: restaurant, mobile orders",,What analytics approach reveals profit leakage in our restaurant chain's mobile orders?
+169,similar,corporate-business,keep,e-commerce/customer analytics signals: sku,,What is the most effective way to monitor SKU performance?
+170,similar,corporate-business,remove,domain drift: saas,,How do we align SaaS monetization tiers with current market positioning data?
+171,similar,corporate-business,remove,domain drift: agribusiness,,What diagnostic steps identify abnormal return rates in our agribusiness supply chain?
+172,similar,corporate-business,remove,domain drift: b-bbee,,What RFM thresholds best identify B-BBEE compliant partners for targeted marketing campaigns?
+173,similar,corporate-business,keep,"e-commerce/customer analytics signals: conversion, traffic",,What metrics reveal the disconnect between our site traffic and actual conversion rates?
+174,similar,corporate-business,remove,"domain drift: enterprise, efd, marine enterprise",,How do we segment marine enterprise clients based on EFD compliance and transaction history?
+175,similar,corporate-business,review,ambiguous relevance or possible unsupported benchmark/target; excluded pending manual review,,What is the ideal ratio of new to returning customers?
+176,similar,corporate-business,remove,"domain drift: enterprise, saas",,What base-to-commission ratios maximize retention for enterprise SaaS sales teams without inflating costs?
+177,similar,corporate-business,review,no clear e-commerce signal in prompt; excluded pending manual review,,How do I distinguish between seasonal spikes and sustainable growth trends?
+178,similar,corporate-business,review,no clear e-commerce signal in prompt; excluded pending manual review,,What analytics distinguish sustainable digital retail growth from temporary platform mechanic spikes?
+179,similar,corporate-business,keep,"e-commerce/customer analytics signals: e-commerce, conversion, funnel",,Which KPIs reveal bottlenecks in our cross-border e-commerce conversion funnel?
+180,similar,corporate-business,keep,"e-commerce/customer analytics signals: customer lifetime, lifetime value",,How do I calculate the customer lifetime value for subscription models?
+181,similar,corporate-business,keep,e-commerce/customer analytics signals: conversion,,What are the primary causes of a drop in conversion rate?
+182,similar,corporate-business,keep,e-commerce/customer analytics signals: returns,,How do I analyze the impact of returns on net profit?
+183,similar,corporate-business,keep,"e-commerce/customer analytics signals: average order value, aov, order value",,What is the difference between AOV and Average Order Value?
+184,similar,corporate-business,review,no clear e-commerce signal in prompt; excluded pending manual review,,How do I calculate the cost of serving a single customer?
+185,original,,seed,"original seed row, retained once from seed file",,How do I calculate return rate?
+186,similar,corporate-business,keep,e-commerce/customer analytics signals: cross-sell,,Which KPIs indicate a failing cross-selling strategy?
+187,similar,corporate-business,remove,domain drift: qsr,,Do limited-time QSR collaborations artificially inflate our short-term customer acquisition costs?
+188,similar,corporate-business,remove,domain drift: bafo,,How do we quantify the strategic value of a BAFO tactic in high-stakes corporate negotiations?
+189,similar,corporate-business,review,no clear e-commerce signal in prompt; excluded pending manual review,,How do I measure the lift from a targeted email campaign?
+190,similar,corporate-business,keep,"e-commerce/customer analytics signals: attribution, customer journey",,What is the best way to track the customer journey attribution?
+191,similar,corporate-business,remove,domain drift: mdf governance,,Which MDF governance metrics ensure partner growth while maintaining CFO-grade compliance standards?
+192,similar,corporate-business,keep,"e-commerce/customer analytics signals: discount, dormant customers",,How can I determine the optimal discount for dormant customers?
+193,similar,corporate-business,remove,"domain drift: real estate, nft",,What liquidity metrics indicate institutional adoption readiness for our real estate tech NFTs?
+194,similar,corporate-business,keep,e-commerce/customer analytics signals: price elasticity,,What is the effect of price elasticity on sales volume?
+195,similar,corporate-business,keep,"e-commerce/customer analytics signals: e-commerce, price elasticity",,How do I identify the tipping point for price elasticity in e-commerce?
+196,original,,seed,"original seed row, retained once from seed file",,What is a data-quality check before trusting a dashboard?
+197,similar,corporate-business,keep,e-commerce/customer analytics signals: recommendation engine,,Which KPI monitors the effectiveness of a personalized recommendation engine?
+198,similar,corporate-business,keep,e-commerce/customer analytics signals: repeat buyers,,Which metric tracks the transition from first-time to repeat buyers?
+199,similar,corporate-business,review,ambiguous relevance or possible unsupported benchmark/target; excluded pending manual review,,How do we profile competitors' digital footprints to refine our own customer segmentation?
+200,similar,corporate-business,keep,e-commerce/customer analytics signals: lifetime value,,How do I calculate the lifetime value of a first-time buyer?
+201,similar,corporate-business,remove,domain drift: mid-career reps,,How can mid-career reps use diagnostic metrics to transition into strategic leadership?
+202,similar,corporate-business,remove,domain drift: tourism,,How should we redefine 'active user' for tourism operators facing load-shedding disruptions?
+203,similar,corporate-business,keep,e-commerce/customer analytics signals: repeat purchase,,Which metrics explain the drop in repeat purchases for our multi-location retail chain?
+204,similar,corporate-business,keep,e-commerce/customer analytics signals: returns,,How do I analyze the correlation between returns and product quality?
+205,similar,corporate-business,remove,"domain drift: enterprise, enterprise deal, meddpicc",,How do we apply MEDDPICC diagnostics to rescue stalled enterprise deal pipelines?
+206,similar,corporate-business,remove,"domain drift: coffee export, mobile transaction",,How do we investigate revenue anomalies in coffee exports using mobile transaction logs?
+207,similar,corporate-business,remove,domain drift: ramp time,,What behavioral data points in onboarding most strongly correlate with reduced ramp time for reps?
+208,similar,corporate-business,remove,domain drift: farmer,,What pricing adjustments maximize Tamil Nadu farmer profits without hurting volume metrics?
+209,original,,seed,"original seed row, retained once from seed file",,How is customer lifetime value different from average order value?
+210,similar,corporate-business,review,ambiguous relevance or possible unsupported benchmark/target; excluded pending manual review,,What indicates a healthy ratio of new versus returning customers?
+211,similar,corporate-business,keep,"e-commerce/customer analytics signals: average order value, order value",,How does average order value influence the cost per acquisition?
+212,similar,corporate-business,keep,"e-commerce/customer analytics signals: product bundling, bundling strategy",,How do I evaluate the success of a product bundling strategy?
+213,original,,seed,"original seed row, retained once from seed file",,What is a conversion funnel?
+214,original,,seed,"original seed row, retained once from seed file",,Which products should I investigate first for returns?
+215,similar,corporate-business,keep,"e-commerce/customer analytics signals: checkout, conversion, funnel",,How can I optimize the checkout funnel using conversion metrics?
+216,similar,corporate-business,keep,"e-commerce/customer analytics signals: return rate, shipping",,How does the return rate vary across different shipping carriers?
+217,similar,corporate-business,remove,domain drift: mobile return fees,,How do we adjust CLV calculations for increasing mobile return fees?
+218,similar,corporate-business,remove,"domain drift: enterprise, enterprise deal",,Which CRM pipeline indicators best predict a rep's failure to close enterprise deals?
+219,similar,corporate-business,keep,e-commerce/customer analytics signals: attribution,,What is the best way to track multi-channel attribution accuracy?
+220,similar,corporate-business,keep,e-commerce/customer analytics signals: promo,,Which metric best evaluates the efficiency of a promotional campaign?
+221,similar,corporate-business,review,no clear e-commerce signal in prompt; excluded pending manual review,,Why do our automated valuation models consistently miss local luxury waterfront market realities?
+222,similar,corporate-business,remove,duplicate or near-duplicate of an earlier kept prompt,,How do I calculate the average time between repeat purchases?
+223,similar,corporate-business,keep,"e-commerce/customer analytics signals: cart, abandonment, shipping",,How does cart abandonment correlate with shipping cost thresholds?
+224,similar,corporate-business,review,ambiguous relevance or possible unsupported benchmark/target; excluded pending manual review,,How do traditional bargaining habits skew our digital RFM segmentation accuracy?
+225,similar,corporate-business,remove,domain drift: go-to-market,,What psychological insights from buyer behavior data refine our startup's go-to-market sales strategy?
+226,similar,corporate-business,remove,domain drift: industrial automation,,How do we map stakeholder landscapes to overcome technical adoption barriers in industrial automation?
+227,similar,corporate-business,keep,"e-commerce/customer analytics signals: delivery, order density, last-mile delivery",,How does order density affect the cost of last-mile delivery?
+228,similar,corporate-business,review,no clear e-commerce signal in prompt; excluded pending manual review,,What KPIs best balance quantitative sales data with qualitative team leadership performance?
+229,similar,corporate-business,remove,domain drift: foreign exchange,,What retention metrics matter most for clients holding foreign exchange documentation records?
+230,similar,corporate-business,keep,e-commerce/customer analytics signals: retention,,Which metric best indicates a decline in customer retention efficiency?
+231,similar,corporate-business,keep,e-commerce/customer analytics signals: churn,,What is the formula for calculating the customer churn rate?
+232,similar,corporate-business,remove,domain drift: agricultural,,Which supply chain metrics most accurately predict revenue leakage in our agricultural output?
+233,similar,corporate-business,keep,e-commerce/customer analytics signals: conversion,,How do I identify the primary cause of a conversion rate drop?
+234,similar,corporate-business,remove,domain drift: billion-dollar,,How do we align executive job narratives with billion-dollar growth strategies using sales rigor?
+235,similar,corporate-business,remove,domain drift: invoices,,How do we generate audit-ready invoices that reflect real-time SME cash flow needs accurately?
+236,original,,seed,"original seed row, retained once from seed file",,What does GA4 session conversion rate mean?
+237,original,,seed,"original seed row, retained once from seed file",,My dashboard total does not match my order export. What should I check?
+238,similar,corporate-business,remove,domain drift: auction,,Which auction dynamics metrics best explain the liquidity gap between agent value and fair market?
+239,similar,corporate-business,remove,domain drift: restaurant,,How can we diagnose payment abandonment rates in our restaurant chain's mobile checkout?
+240,similar,corporate-business,keep,"e-commerce/customer analytics signals: average order value, discount, order value",,How do I analyze the impact of discounts on average order value?
+241,original,,seed,"original seed row, retained once from seed file",,What is RFM segmentation?
+242,similar,corporate-business,keep,"e-commerce/customer analytics signals: inventory, inventory turnover",,Which weather-pattern correlations most significantly impact our outdoor apparel inventory turnover?
+243,similar,corporate-business,remove,"domain drift: b2b, trade show",,Which attendee engagement metrics at trade shows most accurately predict post-event B2B conversion?
+244,original,,seed,"original seed row, retained once from seed file",,What is stock-out rate?
+245,similar,corporate-business,keep,e-commerce/customer analytics signals: cohort,,How can I identify high-value customers using cohort analysis?
+246,similar,corporate-business,remove,domain drift: qualified lead,,What is the difference between a lead and a qualified lead?
+247,similar,corporate-business,remove,domain drift: food shop,,Can localized point accrual rates distort our small food shop loyalty analytics?
+248,similar,corporate-business,remove,domain drift: mobile money,,How should we adjust coffee supply chain forecasts based on mobile money transaction trends?
+249,similar,corporate-business,remove,duplicate or near-duplicate of an earlier kept prompt,,Which metric identifies the most profitable customer segments?
+250,similar,corporate-business,remove,"domain drift: vat, oil and gas",,How do we segment oil and gas suppliers by VAT compliance and payment speed?
+251,similar,corporate-business,review,no clear e-commerce signal in prompt; excluded pending manual review,,How can we segment high-value clients using recent transaction frequency data?
+252,similar,corporate-business,keep,"e-commerce/customer analytics signals: checkout, upsell",,Which KPI tracks the success of an upsell strategy at checkout?
+253,similar,corporate-business,remove,domain drift: healthcare,,How can we detect fraud patterns in EBM invoicing data for healthcare startups?
+254,similar,corporate-business,remove,"domain drift: vat, go-to-market",,How do consumer behavior signals inform our go-to-market innovation for scaling B2C startups?
+255,similar,corporate-business,remove,"domain drift: vat, financial recruits",,What motivational messaging metrics drive highest compliance among non-traditional remote financial recruits?
+256,similar,corporate-business,keep,e-commerce/customer analytics signals: shipping,,How does shipping speed correlate with customer satisfaction scores?
+257,similar,corporate-business,keep,e-commerce/customer analytics signals: flash sale,,Which KPIs best measure the success of a flash sale event?
+258,similar,corporate-business,remove,"domain drift: sponsorship, b2b",,Which sponsorship tier metrics best predict long-term B2B partner retention rates?
+259,similar,corporate-business,keep,"e-commerce/customer analytics signals: repeat purchase, purchase frequency",,Which retail analytics explain the drop in repeat purchase frequency?
+260,similar,corporate-business,remove,domain drift: recruitment,,How do we distinguish legitimate direct sales volume from illegal recruitment patterns in financial data?
+261,similar,corporate-business,keep,e-commerce/customer analytics signals: discount,,How do I analyze the impact of discounts on margins?
+262,similar,corporate-business,remove,"domain drift: real estate, m-pesa",,How do we correlate M-Pesa transaction volumes with real estate lead conversion rates?
+263,similar,corporate-business,remove,"domain drift: agricultural, cooperative",,How do we cluster agricultural cooperative members by repayment reliability and purchase volume?
+264,similar,corporate-business,remove,domain drift: challenger sale,,How do we measure the commercial teaching impact of the Challenger Sale methodology on revenue?
+265,original,,seed,"original seed row, retained once from seed file",,Why do cancelled orders distort sales reports?
+266,similar,corporate-business,keep,"e-commerce/customer analytics signals: average order value, customer segment, order value",,How do I calculate the average order value per customer segment?
+267,similar,corporate-business,keep,"e-commerce/customer analytics signals: rfm, segmentation",,How do I identify 'at-risk' customers using RFM segmentation data?
+268,similar,corporate-business,remove,"domain drift: agricultural, biofuel",,How do regional biofuel pre-sales cycles affect our agricultural commodity demand forecasting?
+269,similar,corporate-business,review,no clear e-commerce signal in prompt; excluded pending manual review,,What behavioral psychology data points make complex value-driven sales frameworks actionable for reps?
+270,similar,corporate-business,keep,e-commerce/customer analytics signals: retention,,What metric best indicates a decline in customer retention rates?
+271,similar,corporate-business,review,no clear e-commerce signal in prompt; excluded pending manual review,,Which KPI best measures the effectiveness of a re-engagement campaign?
+272,similar,corporate-business,remove,domain drift: flagship stores,,What conflict resolution metrics convert挑剔 shoppers into loyal clients in high-volume flagship stores?
+273,similar,corporate-business,remove,domain drift: agribusiness,,Which customer segments offer the highest growth potential for our agribusiness export portfolio?
+274,similar,corporate-business,remove,duplicate or near-duplicate of an earlier kept prompt,,How does a high return rate affect net promoter score?
+275,similar,corporate-business,keep,"e-commerce/customer analytics signals: e-commerce, churn",,How do I calculate the churn rate for non-subscription e-commerce models?
+276,similar,corporate-business,keep,e-commerce/customer analytics signals: rfm,,What does a low frequency score indicate in RFM analysis?
+277,similar,corporate-business,remove,duplicate or near-duplicate of an earlier kept prompt,,How do I measure the effectiveness of a cross-selling strategy?
+278,similar,corporate-business,keep,e-commerce/customer analytics signals: returns,,How should I account for partial returns in sales diagnostics?
+279,similar,corporate-business,remove,duplicate or near-duplicate of an earlier kept prompt,,How do I calculate the Customer Acquisition Cost payback period?
+280,similar,corporate-business,keep,e-commerce/customer analytics signals: product category,,How should I segment customers based on product category affinity?
+281,similar,corporate-business,review,no clear e-commerce signal in prompt; excluded pending manual review,,What is the best way to measure the value of a lead?
+282,similar,corporate-business,remove,duplicate or near-duplicate of an earlier kept prompt,,Which metric helps evaluate the success of a loyalty program?
+283,similar,corporate-business,remove,"domain drift: cross-border financial, financial reporting",,Which diagnostic steps clarify documentation delays in our cross-border financial reporting?
+284,similar,corporate-business,remove,duplicate or near-duplicate of an earlier kept prompt,,How does a high return rate impact my LTV calculations?
+285,similar,corporate-business,keep,"e-commerce/customer analytics signals: customer lifetime, lifetime value",,What is the most accurate way to predict future customer lifetime value?
+286,similar,corporate-business,remove,domain drift: pharma,,How do we measure last-mile delivery efficiency against regulatory compliance in pharma distribution?
+287,similar,corporate-business,keep,e-commerce/customer analytics signals: discount,,Which diagnostic reveals if discounting is eroding our premium segment?
+288,original,,seed,"original seed row, retained once from seed file",,Many people view products but few add to cart. What might be wrong?
+289,original,,seed,"original seed row, retained once from seed file",,What data do I need before blaming product quality for returns?
+290,similar,corporate-business,remove,duplicate or near-duplicate of an earlier kept prompt,,How do I identify 'at-risk' customers using RFM analysis?
+291,similar,corporate-business,remove,domain drift: tourism,,How do we calculate customer lifetime value for seasonal tourism bookings?
+292,similar,corporate-business,review,no clear e-commerce signal in prompt; excluded pending manual review,,How do we forecast revenue impact of changing our return policy?
+293,similar,corporate-business,remove,"domain drift: mobile money, mobile money fees",,Which retail analytics reveal the impact of mobile money fees on our net profit margins?
+294,similar,corporate-business,review,no clear e-commerce signal in prompt; excluded pending manual review,,What is the difference between gross margin and contribution margin?
+295,similar,corporate-business,remove,domain drift: construction project,,What construction project metrics best predict client payment delays in our POS data?
+296,similar,corporate-business,remove,"domain drift: saas, meddpicc",,How do we apply MEDDPICC qualification frameworks to reduce cycle time in complex SaaS deals?
+297,similar,corporate-business,keep,"e-commerce/customer analytics signals: retention, cohort",,What is the most accurate way to calculate cohort retention?
+298,similar,corporate-business,keep,"e-commerce/customer analytics signals: sku, inventory, inventory turnover",,What is the relationship between SKU proliferation and inventory turnover?
+299,similar,corporate-business,keep,"e-commerce/customer analytics signals: repeat purchase, organic repeat",,Which metric best indicates a decline in organic repeat purchase rates?
+300,similar,corporate-business,review,ambiguous relevance or possible unsupported benchmark/target; excluded pending manual review,,What is the ideal frequency for refreshing RFM customer segments?
